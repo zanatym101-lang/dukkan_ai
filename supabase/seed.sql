@@ -1,0 +1,15 @@
+-- Optional local seed file.
+-- Keep production tenant data out of this file.
+--
+-- Next phase TODO:
+-- 1. Create a local test auth user through Supabase Auth.
+-- 2. Insert the matching profile with id = auth.users.id.
+-- 3. Insert a store, owner/admin roles, and owner membership.
+--
+-- Example permissions JSON for an owner role:
+-- {
+--   "store.manage": true,
+--   "members.manage": true,
+--   "settings.manage": true,
+--   "audit.read": true
+-- }
